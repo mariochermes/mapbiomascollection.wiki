@@ -8,4 +8,4 @@
 
 * **Run plugin**  
 * **Change year and classes**
-![alt-text-1](https://github.com/lmotta/mapbiomascollection/blob/master/doc/initiatives_classes.png "Collection layer")  
+![alt-text-1](https://github.com/mariochermes/mapbiomascollection/blob/master/doc/initiatives_classes.png "Collection layer")  
