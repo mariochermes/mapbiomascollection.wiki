@@ -9,5 +9,5 @@ The ***MapBiomas Collection*** adds Mapbiomas annual land's use and coverage map
 ## Steps: ##  
 
 * **Run plugin**  
-* **Change year and/or classes**
+* **Change year and classes**
 ![alt-text-1](https://github.com/lmotta/mapbiomascollection/blob/master/doc/layer_collection.png "Collection layer")  
